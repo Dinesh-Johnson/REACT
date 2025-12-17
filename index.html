@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React</title>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- React CDN -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+
+    <script>
+      let profile = React.createElement("div", { id: "profileDiv" }, [
+        React.createElement("h1", {}, "Student Profile"),
+        React.createElement("h3", {}, "Name: Dinesh"),
+        React.createElement("p", {}, "Course: Java Full Stack"),
+        React.createElement(
+          "a",
+          { href: "https://github.com/Dinesh-Johnson", target: "_blank" },
+          "Visit GitHub"
+        ),
+        React.createElement("br"),
+        React.createElement("img", {
+          src: "media/dinesh.jpg",
+          alt: "Profile Image",
+          width: "150px",
+          height: "150px",
+        }),
+      ]);
+
+      // Render to root
+      let root = ReactDOM.createRoot(document.getElementById("root"));
+      root.render(profile);
+    </script>
+  </body>
+</html>
